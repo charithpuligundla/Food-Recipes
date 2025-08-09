@@ -1,0 +1,107 @@
+.time {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    text-align: center;
+}
+
+.stop-watch {
+    border: 3px solid black;
+    width: fit-content;
+    height:fit-content;
+    padding: 0 20px 20px 20px;
+    background-color: rgb(178, 255, 255);
+    border-radius: 15px;
+}
+
+.stop-watch p {
+    font-size: 30px;
+    padding: 3px;
+    border: 2px solid rgb(88, 88, 88);
+    border-radius: 7px;
+    width: 30px;
+}
+
+.btn-div button {
+    border: none;
+    width: 40px;
+    height: 40px;
+    font-size: 30px;
+    color: aliceblue;
+    background-color: rgb(1, 149, 255);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.btn-div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.details-outer-div img{
+   height:300px;
+   width:300px;
+   border-radius: 50%;
+   display: block;
+   margin:20px auto;
+}
+.ingredients{
+    height:320px;
+    overflow-y: scroll;
+    width:50%;
+    border:2px solid black;
+    border-radius: 10px;
+}
+.ingr-watch{
+    display: flex;
+    flex-wrap: wrap;
+    gap:12%;
+    justify-content: center;
+    align-items: center;
+}
+.heading{
+    width:fit-content;
+    margin:10px auto;
+    font-family:cursive;
+    text-decoration:underline;
+    text-decoration-style:wavy;
+}
+.h2-ingredients{
+    width: fit-content;
+    margin:2px 2px 5px 13%;
+    font-family: cursive;
+}
+h3{
+    width: fit-content;
+    margin:20px auto;
+}
+.h2-instruction{
+    width: fit-content;
+    margin: 2px 2px 5px 30px;
+    font-family: cursive;
+}
+.instructions p{
+    font-size: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.ingredients p{
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.foot{
+    background-color: rgb(1, 255, 247);
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.foot p{
+    color:rgb(255, 255, 255);
+    font-size: 25px;
+    font-family:monospace;
+}

@@ -1,0 +1,31 @@
+.outer-home-div {
+   background-size: cover;
+      height: 94vh;
+      background-image: url('back5.jpg');
+      display:flex;
+      flex-direction: column;
+      text-align: center;
+      justify-content: center;
+}
+.outer-home-div h4{
+   color:rgb(255, 242, 0);
+   font-size: 24px;
+   font-family:cursive;
+}
+#getstarted{
+      margin:0 auto;
+      display: block;
+      border-radius:4px;
+      font-size: 25px;
+      border:none;
+      background-color: aqua;
+}
+.getstarted-btn-link{
+    color: cornsilk;
+    font-weight: 600;
+    font-family: monospace;
+    text-decoration: none;
+}
+#getstarted:hover{
+   box-shadow: 0 0 10px 3px rgb(125, 125, 125);
+}

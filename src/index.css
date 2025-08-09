@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: black;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.navlink {
+  text-decoration: none;
+  color: rgb(238, 234, 227);
+  font-size: 20px;
+}
+
+.navlink:hover {
+  text-shadow: 2px 2px 2px rgb(255, 146, 3);
+}
